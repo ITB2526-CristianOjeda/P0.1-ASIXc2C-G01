@@ -56,5 +56,3 @@ El MVP consistirá en desplegar una versión funcional de **extagram** en **una 
 
 * **Rellenad el corchete del MVP:** decidid si en esta primera máquina vais a probar primero la subida a carpeta (`uploads/`) o a base de datos, y anotadlo ahí[cite: 6].
 * **Revisad los dominios del código base:** en `extagram.php` y `upload.php` aparecen `db.extagram.itb`, `static.extagram.itb` y `storage.extagram.itb`; en una sola máquina (o al arrancar el MVP) tendréis que tener en cuenta cómo se resuelven (por ejemplo con `/etc/hosts` o ajustando temporalmente la ruta/host de pruebas) para que no falle la conexión a MySQL ni la carga de CSS/imágenes.
-
-¿Queréis que vayamos afinando este borrador o que revisemos cómo resolver esos nombres/rutas del código (`db.extagram.itb`, `static.extagram.itb`, `storage.extagram.itb`) para vuestro MVP?
