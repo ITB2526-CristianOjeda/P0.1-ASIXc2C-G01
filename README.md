@@ -32,6 +32,7 @@ Sprints quincenales de **10 horas** de duración cada uno:
 - `README.md`: visión general del proyecto, equipo, sprints y estructura.
 - `docs/Sprint1/`: análisis inicial, tecnologías y diseño mínimamente viable (MVP).
 - `docs/Sprint2/`: segregación inicial con contenedores Docker y esquema de red.
-- `docs/Sprint3/`: cierre de la segregación en Docker, pruebas de operativa y caída de nodos redundantes.- `docs/actas/`: actas en Markdown de *Sprint Planning* y *Sprint Review* con capturas de ProofHub.
+- `docs/Sprint3/`: cierre de la segregación en Docker, pruebas de operativa y caída de nodos redundantes.
+- `docs/actas/`: actas en Markdown de *Sprint Planning* y *Sprint Review* con capturas de ProofHub.
 - `docs/img/`: capturas de pantalla de ProofHub, diagramas y evidencias de pruebas.
 - `config/`: archivos de configuración, código base de `extagram`, esquema SQL y definiciones de contenedores.
