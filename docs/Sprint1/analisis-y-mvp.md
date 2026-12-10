@@ -28,33 +28,29 @@ El proyecto consiste en desplegar la aplicación web **extagram**, desarrollada 
 ### Necesidades del Sprint 1
 - Repositorio en GitHub configurado y accesible para todo el equipo, con validación por clave pública/privada (SSH) y documentación del flujo con `git clone`, `git add`, `git commit -m`, `git push` y `git pull`.
 - Seguimiento de tareas en ProofHub y registro de actas de *Sprint Planning* y *Sprint Review* en Markdown con capturas de pantalla de ProofHub.
-- Una máquina/entorno de pruebas en el que instalar y configurar el servidor web, PHP y base de datos para el MVP.
+- Una máquina virtual de pruebas en la que instalar y configurar el servidor web, PHP-FPM y MySQL para validar el MVP.
 
 ### Tecnologías previstas
-- **Servidor web y aplicación:** NGINX o Apache (para el MVP inicial en una sola máquina) y `nginx:alpine` + `php:fpm` en la arquitectura segregada posterior.
-- **Base de datos:** MySQL (`extagram_db`).
+- **Entorno de pruebas (MVP):** máquina virtual **Ubuntu** en **iSarD**.
+- **Servidor web y aplicación:** **NGINX** + **PHP-FPM** para el MVP inicial en una sola máquina, evolucionando a contenedores `nginx:alpine` y `php:fpm` en la arquitectura segregada posterior.
+- **Base de datos:** **MySQL** (`extagram_db`).
 - **Contenedores y red (fases siguientes):** Docker y herramienta de diseño de red tipo Packet Tracer (o similar).
 - **Gestión y control de versiones:** GitHub (SSH), ProofHub y documentación en Markdown.
 
 ## 3. Diseño mínimamente viable (MVP - Sprint 1)
 
-### Alcance del MVP
-El MVP consistirá en desplegar una versión funcional de **extagram** en **una sola máquina** utilizando un servidor web (NGINX o Apache) y PHP/base de datos para repasar la instalación y configuración de módulos y servicios.
+### Alcance y entorno del MVP
+El MVP consistirá en desplegar una versión funcional de **extagram** en **una sola máquina virtual Ubuntu en iSarD**, utilizando **NGINX**, **PHP-FPM** y **MySQL**. Se ha elegido **NGINX** frente a Apache para repasar desde el primer sprint su configuración con PHP-FPM, ya que será el mismo servidor web empleado en los contenedores (`nginx:alpine`) en los sprints siguientes.
 
-### Método de carga de imágenes para el MVP
-- **Método elegido inicialmente:** [Indicar si empezáis guardando en carpeta `uploads/` como en `upload.php` o guardando en base de datos, y por qué lo habéis elegido primero].
-- **Comprobaciones básicas del MVP:**
-  - Cargar la página principal de `extagram` y comprobar los estilos (`style.css`) y la imagen de previsualización (`preview.svg`).
-  - Publicar un texto e imagen y verificar que se almacena correctamente y se muestra en el listado.
+### Resolución de nombres y dominios
+Para mantener el código base prácticamente intacto sin montar todavía un servidor DNS, se utilizará el archivo `/etc/hosts` de la máquina Ubuntu apuntando los dominios del proyecto a local (`127.0.0.1`):
+
+```text
+127.0.0.1 extagram.itb db.extagram.itb static.extagram.itb storage.extagram.itb
+```
 
 ## 4. Tareas y reparto provisional (pendiente de confirmar en ProofHub)
 - [ ] Revisar y ajustar el código base (`extagram.php`, `upload.php`, `style.css`, `preview.svg`) y el script SQL para el entorno del MVP.
 - [ ] Instalar y configurar el servidor web y servicios necesarios en la máquina del MVP.
 - [ ] Probar la subida y visualización de imágenes y documentar los resultados en este mismo Sprint.
 - [ ] Configurar y documentar la validación por clave SSH con GitHub y los comandos Git utilizados.
-
-
-### Cómo adaptarlo en un par de minutos
-
-* **Rellenad el corchete del MVP:** decidid si en esta primera máquina vais a probar primero la subida a carpeta (`uploads/`) o a base de datos, y anotadlo ahí[cite: 6].
-* **Revisad los dominios del código base:** en `extagram.php` y `upload.php` aparecen `db.extagram.itb`, `static.extagram.itb` y `storage.extagram.itb`; en una sola máquina (o al arrancar el MVP) tendréis que tener en cuenta cómo se resuelven (por ejemplo con `/etc/hosts` o ajustando temporalmente la ruta/host de pruebas) para que no falle la conexión a MySQL ni la carga de CSS/imágenes.
