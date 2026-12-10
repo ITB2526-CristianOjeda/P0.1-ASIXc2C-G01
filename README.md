@@ -5,6 +5,7 @@ Repositorio del proyecto **P0.1** del módulo **0379 - Projecte intermodular d'a
 ## Integrantes del equipo
 - **Cristian Ojeda**
 - **Sorin Nicoara**
+- **Eduardo Perales**
 
 > **Responsabilidad compartida:** Cada miembro del equipo es responsable de la totalidad del contenido del proyecto (independientemente de qué parte haya desarrollado), de poder defenderlo ante el profesorado y de su custodia, manteniendo el acceso y el trabajo en equipo activos en todo momento.
 
