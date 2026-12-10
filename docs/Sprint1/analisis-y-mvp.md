@@ -31,7 +31,7 @@ El proyecto consiste en desplegar la aplicación web **extagram**, desarrollada 
 - Una máquina virtual de pruebas en la que instalar y configurar el servidor web, PHP-FPM y MySQL para validar el MVP.
 
 ### Tecnologías previstas
-- **Entorno de pruebas (MVP):** máquina virtual **Ubuntu** en **iSarD**.
+- **Entorno de pruebas (MVP):** máquina virtual **Ubuntu** en **ISARD**.
 - **Servidor web y aplicación:** **NGINX** + **PHP-FPM** para el MVP inicial en una sola máquina, evolucionando a contenedores `nginx:alpine` y `php:fpm` en la arquitectura segregada posterior.
 - **Base de datos:** **MySQL** (`extagram_db`).
 - **Contenedores y red (fases siguientes):** Docker y herramienta de diseño de red tipo Packet Tracer (o similar).
@@ -40,7 +40,7 @@ El proyecto consiste en desplegar la aplicación web **extagram**, desarrollada 
 ## 3. Diseño mínimamente viable (MVP - Sprint 1)
 
 ### Alcance y entorno del MVP
-El MVP consistirá en desplegar una versión funcional de **extagram** en **una sola máquina virtual Ubuntu en iSarD**, utilizando **NGINX**, **PHP-FPM** y **MySQL**. Se ha elegido **NGINX** frente a Apache para repasar desde el primer sprint su configuración con PHP-FPM, ya que será el mismo servidor web empleado en los contenedores (`nginx:alpine`) en los sprints siguientes.
+El MVP consistirá en desplegar una versión funcional de **extagram** en **una sola máquina virtual Ubuntu en ISARD**, utilizando **NGINX**, **PHP-FPM** y **MySQL**. Se ha elegido **NGINX** frente a Apache para repasar desde el primer sprint su configuración con PHP-FPM, ya que será el mismo servidor web empleado en los contenedores (`nginx:alpine`) en los sprints siguientes.
 
 ### Resolución de nombres y dominios
 Para mantener el código base prácticamente intacto sin montar todavía un servidor DNS, se utilizará el archivo `/etc/hosts` de la máquina Ubuntu apuntando los dominios del proyecto a local (`127.0.0.1`):
