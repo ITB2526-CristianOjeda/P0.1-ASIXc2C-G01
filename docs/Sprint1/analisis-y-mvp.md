@@ -1,6 +1,6 @@
 # Sprint 1 - Análisis inicial y diseño mínimamente viable (MVP)
 
-**Grupo:** G01 (Cristian Ojeda, Sorin Nicoara)  
+**Grupo:** G01 (Eduardo Perales, Cristian Ojeda, Sorin Nicoara)  
 **Periodo del Sprint 1:** `15/12/25 - 19/01/26` (10 horas de duración)
 
 ## 1. Análisis del proyecto
