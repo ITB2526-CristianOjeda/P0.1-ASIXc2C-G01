@@ -9,6 +9,8 @@
 El proyecto consiste en desplegar la aplicación web **extagram**, desarrollada en PHP y respaldada por una base de datos MySQL, para permitir subir y publicar imágenes con alta disponibilidad y escalabilidad. En este primer sprint se sientan las bases analizando el sistema, preparando el repositorio y levantando un primer prototipo funcional en una sola máquina antes de pasar a la segregación en contenedores Docker (`S1` a `S7`) en los sprints siguientes.
 
 ### Arquitectura objetivo (visión general del proyecto)
+<img width="554" height="634" alt="image" src="https://github.com/user-attachments/assets/449a4613-9182-48b4-8586-ad2a9adfb28d" />
+
 - **S1 (`nginx:alpine`):** proxy inverso y balanceador de carga para las peticiones a `extagram.php` entre `S2` y `S3`, además de enrutar el resto de peticiones.
 - **S2 y S3 (`php:fpm`):** ejecución dinámica de `extagram.php` con balanceo de carga.
 - **S4 (`php:fpm`):** ejecución de `upload.php` y guardado de las imágenes subidas en el directorio `/uploads`.
