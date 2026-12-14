@@ -25,4 +25,4 @@ Realizar el análisis inicial del proyecto **extagram** y de las tecnologías ne
 ## 4. Evidencia de ProofHub
 Las tareas del Sprint 1 se encuentran registradas en ProofHub. A continuación se añade la captura de pantalla con el estado de las tareas:
 
-<!-- Inserta aquí la captura de pantalla del estado de las tareas en ProofHub -->
+<img width="672" height="789" alt="image" src="https://github.com/user-attachments/assets/f74dba29-75ea-4d53-9b96-5e85a1f04f86" />
