@@ -49,8 +49,10 @@ Para mantener el código base prácticamente intacto sin montar todavía un serv
 127.0.0.1 extagram.itb db.extagram.itb static.extagram.itb storage.extagram.itb
 ```
 
-## 4. Tareas y reparto provisional (pendiente de confirmar en ProofHub)
-- [ ] Revisar y ajustar el código base (`extagram.php`, `upload.php`, `style.css`, `preview.svg`) y el script SQL para el entorno del MVP.
-- [ ] Instalar y configurar el servidor web y servicios necesarios en la máquina del MVP.
-- [ ] Probar la subida y visualización de imágenes y documentar los resultados en este mismo Sprint.
-- [ ] Configurar y documentar la validación por clave SSH con GitHub y los comandos Git utilizados.
+## 4. Tareas y reparto
+- [ ] **1. Estructura de GitHub y análisis inicial** *(Cristian Ojeda)*: mantener la estructura de carpetas del repositorio, actualizar el `README.md` y dejar definido `docs/Sprint1/analisis-y-mvp.md`.
+- [ ] **2. Configuración SSH y flujo Git** *(Sorin Nicoara)*: configurar la clave pública/privada SSH con GitHub y documentar el flujo con `git clone`, `git add`, `git commit -m`, `git push` y `git pull`.
+- [ ] **3. Entorno VM ISARD y Base de Datos** *(Sorin Nicoara)*: preparar la VM Ubuntu en ISARD (`192.168.1.2/24` en `enp3s0`), configurar `/etc/hosts`, instalar NGINX, PHP-FPM y MySQL, y crear `extagram_db`, `extagram_admin` y la tabla `posts`.
+- [ ] **4. Configuración de NGINX y código base** *(Cristian Ojeda)*: configurar los *server blocks* de NGINX para `extagram.itb`, `static.extagram.itb` y `storage.extagram.itb`, desplegar `extagram.php`, `upload.php`, `style.css` y `preview.svg` (ajustando `https://` a `http://` para el MVP) y asignar permisos a `uploads/`.
+- [ ] **5. Pruebas del MVP y evidencias** *(Cristian Ojeda)*: comprobar que carga la web con estilos (`style.css`) y `preview.svg`, probar la subida y visualización de imágenes en `uploads/` y en el listado, y documentar los resultados con capturas en `docs/Sprint1/sprint1.md`.
+- [ ] **6. Gestión en ProofHub y Actas** *(Sorin Nicoara)*: registrar las tareas en ProofHub y completar las actas de *Sprint 1 Planning* y *Sprint 1 Review* en `docs/actas/` con sus capturas de pantalla.
