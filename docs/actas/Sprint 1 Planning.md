@@ -2,7 +2,7 @@
 
 **Proyecto:** P0.1 - Desplegament aplicació extagram (Mòdul 0379)  
 **Grupo:** 2 integrantes (Sorin Nicoara, Cristian Ojeda)  
-**Sprint:** Sprint 1 (`15/12/25 - 19/01/26`, 10 horas previstas)  
+**Sprint:** Sprint 1 (`10/12/25 - 19/01/26`, 10 horas previstas)  
 **Estado del acta:** Borrador inicial (pendiente de añadir captura de ProofHub al disponer de acceso)
 
 ## 1. Objetivo del Sprint 1
