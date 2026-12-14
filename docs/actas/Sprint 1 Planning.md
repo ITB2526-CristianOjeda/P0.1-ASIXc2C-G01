@@ -17,7 +17,7 @@ Realizar el análisis inicial del proyecto **extagram** y de las tecnologías ne
 ## 3. Tareas previstas y reparto provisional
 - **1. Estructura de GitHub y análisis inicial** *(Cristian Ojeda)*: mantener la estructura de carpetas del repositorio, actualizar el `README.md` y dejar definido `docs/Sprint1/analisis-y-mvp.md`.
 - **2. Configuración SSH y flujo Git** *(Sorin Nicoara)*: configurar la clave pública/privada SSH con GitHub y documentar el flujo con `git clone`, `git add`, `git commit -m`, `git push` y `git pull`.
-- **3. Entorno VM iSarD y Base de Datos** *(Sorin Nicoara)*: preparar la VM Ubuntu en iSarD, configurar `/etc/hosts`, instalar NGINX, PHP-FPM y MySQL, y crear `extagram_db`, `extagram_admin` y la tabla `posts`.
+- **3. Entorno VM ISARD y Base de Datos** *(Sorin Nicoara)*: preparar la VM Ubuntu en iSarD, configurar `/etc/hosts`, instalar NGINX, PHP-FPM y MySQL, y crear `extagram_db`, `extagram_admin` y la tabla `posts`.
 - **4. Configuración de NGINX y código base** *(Cristian Ojeda)*: configurar los *server blocks* de NGINX para `extagram.itb`, `static.extagram.itb` y `storage.extagram.itb`, desplegar `extagram.php`, `upload.php`, `style.css` y `preview.svg` (ajustando `https://` a `http://`) y asignar permisos a `uploads/`.
 - **5. Pruebas del MVP y evidencias** *(Cristian Ojeda)*: comprobar la carga de la web con estilos y `preview.svg`, probar la subida y visualización de imágenes en `uploads/` y documentar los resultados con capturas en `docs/Sprint1/sprint1.md`.
 - **6. Gestión en ProofHub y Actas** *(Sorin Nicoara)*: volcar las tareas en ProofHub en cuanto se active el espacio y completar las actas de *Sprint 1 Planning* y *Sprint 1 Review* en `docs/actas/` con sus capturas de pantalla.
