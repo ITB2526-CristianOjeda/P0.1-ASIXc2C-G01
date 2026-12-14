@@ -10,12 +10,12 @@ Repositorio del proyecto **P0.1** del módulo **0379 - Projecte intermodular d'a
 
 ## Objetivo del proyecto
 Desplegar la aplicación web **extagram** (desarrollada en PHP con base de datos MySQL) para subir y publicar imágenes con alta disponibilidad y escalabilidad mediante una red interconectada y servicios segregados en contenedores:
-- **S1 (`nginx:alpine`):** proxy inverso y balanceador de carga hacia `S2` y `S3` para `extagram.php`, además de enrutar las peticiones correspondientes al resto de servicios.
-- **S2 y S3 (`php:fpm`):** ejecución dinámica de `extagram.php` con balanceo de carga.
+- **S1 (`nginx:alpine`):** proxy inverso y balanceador de carga hacia `S2` y `S3` para `extagramSC.php`, además de enrutar las peticiones correspondientes al resto de servicios.
+- **S2 y S3 (`php:fpm`):** ejecución dinámica de `extagramSC.php` con balanceo de carga.
 - **S4 (`php:fpm`):** ejecución de `upload.php` y almacenamiento de imágenes en el directorio `/uploads`.
 - **S5 (`nginx:alpine`):** servidor estático para las imágenes subidas.
 - **S6 (`nginx:alpine`):** servidor estático para `style.css` y `preview.svg`.
-- **S7 (`mysql`):** base de datos MySQL (`extagram_db`, tabla `posts`), preparada para replicar/respaldar el contenido de la carpeta de imágenes como `BLOB` si la carpeta no está disponible.
+- **S7 (`mysql`):** base de datos MySQL (`extagramSC_db`, tabla `posts`), preparada para replicar/respaldar el contenido de la carpeta de imágenes como `BLOB` si la carpeta no está disponible.
 
 ## Planificación y sprints
 Sprints quincenales de **10 horas** de duración cada uno:
