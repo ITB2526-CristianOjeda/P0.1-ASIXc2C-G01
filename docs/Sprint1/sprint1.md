@@ -32,14 +32,14 @@ Detalles de los *server blocks* de NGINX, los archivos de la aplicación y los p
 - **Server blocks configurados:** `extagramSC.itb`, `static.extagramSC.itb` y `storage.extagramSC.itb` (y validación con `sudo nginx -t`).
 - **Ajustes en el código del MVP:**
   - Cambio temporal de `https://` a `http://` en referencias de recursos (`style.css`, `preview.svg` e imágenes servidas desde `storage.extagramSC.itb`) para las pruebas locales del MVP.
-  - Revisión de `extagramSC.php` y `upload.php` (conexión a `db.extagram.itb` y guardado en `uploads/`).
-- **Permisos en `uploads/`:** directorio creado y con permisos de escritura para el usuario del servidor web/PHP-FPM.
+  - Revisión de `extagram.php` y `upload.php` (conexión a `db.extagramSC.itb` y guardado en `var/www/extagram/uploads/`).
+- **Permisos en `var/www/extagram/uploads/`:** directorio creado y con permisos de escritura para el usuario del servidor web/PHP-FPM.
 - **Evidencia:** *(pegar capturas de configuración, `nginx -t` o estructura de carpetas)*
 
 ## 4. Pruebas funcionales del MVP y evidencias
 Comprobación de que la aplicación funciona de principio a fin en el entorno del MVP:
 
-- **Carga de la interfaz:** acceso a `http://extagramsc.itb` verificando que aplican los estilos de `style.css` y se muestra `preview.svg`.
+- **Carga de la interfaz:** acceso a `http://extagramSC.itb` verificando que aplican los estilos de `style.css` y se muestra `preview.svg`.
 - **Subida y visualización de imágenes:** publicación de un texto con una imagen de prueba y comprobación de que:
   1. El fichero se guarda en la carpeta `uploads/`.
   2. El registro queda guardado en `extagramSC_db.posts`.
