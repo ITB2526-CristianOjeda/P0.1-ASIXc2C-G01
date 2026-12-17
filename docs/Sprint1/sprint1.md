@@ -29,7 +29,7 @@ Registro de la preparación de la máquina virtual Ubuntu en ISARD y del servici
 ## 3. Configuración de NGINX y despliegue del código base en B-N01
 Detalles de los *server blocks* de NGINX, los archivos de la aplicación y los permisos de carpetas:
 
-- **Server blocks configurados:** `extagramSC.itb`, `static.extagramSC.itb` y `storage.extagramSC.itb` (y validación con `sudo nginx -t`).
+- **Server blocks configurados:** `extagramSC.itb`+`static.extagramSC.itb` por un lado y `storage.extagramSC.itb` apuntando a /var/www/extagram/uploads por otro (y validación con `sudo nginx -t`).
 - **Ajustes en el código del MVP:**
   - Cambio temporal de `https://` a `http://` en referencias de recursos (`style.css`, `preview.svg` e imágenes servidas desde `storage.extagramSC.itb`) para las pruebas locales del MVP.
   - Revisión de `extagram.php` y `upload.php` (conexión a `db.extagramSC.itb` y guardado en `var/www/extagram/uploads/`).
