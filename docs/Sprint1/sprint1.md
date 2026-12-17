@@ -2,7 +2,7 @@
 
 **Proyecto:** P0.1 - Desplegament aplicació extagram (Mòdul 0379)  
 **Grupo:** G01 (Cristian Ojeda, Sorin Nicoara)  
-**Periodo:** `15/12/25 - 19/01/26`  
+**Periodo:** `15/12/26 - 19/01/27`  
 **Entorno MVP:** VM Ubuntu en ISARD (`192.168.1.2/24`, interfaz `enp3s0`)
 
 ## 1. Configuración SSH y flujo de trabajo con Git
