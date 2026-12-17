@@ -3,7 +3,7 @@
 **Proyecto:** P0.1 - Desplegament aplicació extagram (Mòdul 0379)  
 **Grupo:** G01 (Cristian Ojeda, Sorin Nicoara)  
 **Periodo:** `15/12/26 - 19/01/27`  
-**Entorno MVP:** VM Ubuntu en ISARD (`192.168.1.2/24`, interfaz `enp3s0`)
+**Entorno MVP:** VM Ubuntu en ISARD B-N01 (`192.168.1.2/24`, interfaz `enp3s0`)
 
 ## 1. Configuración SSH y flujo de trabajo con Git
 Documentación del acceso por clave pública/privada con GitHub y comandos empleados para trabajar en equipo:
@@ -26,7 +26,7 @@ Registro de la preparación de la máquina virtual Ubuntu en ISARD y del servici
 - **Base de datos (`extagramSC_db`):** creación de la base de datos, usuario `extagramSC_admin` y tabla `posts`.
 - **Evidencia:** *(pegar capturas de red, servicios o consulta SQL)*
 
-## 3. Configuración de NGINX y despliegue del código base
+## 3. Configuración de NGINX y despliegue del código base en B-N01
 Detalles de los *server blocks* de NGINX, los archivos de la aplicación y los permisos de carpetas:
 
 - **Server blocks configurados:** `extagramSC.itb`, `static.extagramSC.itb` y `storage.extagramSC.itb` (y validación con `sudo nginx -t`).
